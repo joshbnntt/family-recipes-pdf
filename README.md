@@ -21,5 +21,6 @@ Builds the **Family Recipes** Kindle Scribe PDF (tappable contents, A–Z index,
 - v4 – 2026-11-27 – same content; bottom PREV / category / NEXT buttons are now tappable links, cover button text centered.
 
 - v5 – 2026-11-27 – Gingerbread Men Cookies: added egg-free option (ingredient line, step 2, first note). Not yet tested in the recipe.
+- v6 – 2026-11-27 – Gingerbread Men Cookies: dough steps 1–5 replaced with the real wording from the recipe page screenshots (earlier text was filled in by Claude); steps 6–13 checked against sugarspunrun.com.
 
 Note: build the bottom buttons as table cells, not flex items; WeasyPrint drops link annotations on flex items.
