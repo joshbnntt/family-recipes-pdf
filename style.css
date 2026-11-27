@@ -1,0 +1,55 @@
+@page { size: 440.64pt 587.52pt; margin: 51pt 57.6pt 60.5pt 57.6pt;
+  @top-center { content: element(nav); vertical-align: top; padding-top: 18.7pt; }
+  @bottom-center { content: counter(page); font: 9.5pt/13.5pt 'Source Sans 3'; color:#666; vertical-align: top; padding-top: 8pt; } }
+@page :first { margin:0; @top-center{content:none} @bottom-center{content:none} }
+html { font-family: 'Lora','Inter','DejaVu Sans',serif; color:#111; font-size:11.5pt; }
+body { margin:0 }
+#nav { position: running(nav); text-align:center; white-space:nowrap; }
+#nav a { display:inline-block; border:1pt solid #888; border-radius:3pt; padding:2.7pt 13pt; margin:0 4.3pt; font:10pt/14.2pt 'Source Sans 3'; letter-spacing:1pt; text-transform:uppercase; color:#111; text-decoration:none; }
+a { color:inherit; text-decoration:none }
+.page { break-before: page; }
+.lab { font:9.5pt/13.5pt 'Source Sans 3'; letter-spacing:1.7pt; text-transform:uppercase; color:#555; margin:0 0 1.2pt; }
+h1 { font:600 22pt/28.1pt 'Lora'; margin:0; padding-bottom:5pt; border-bottom:1.5pt solid #111; bookmark-level:1; bookmark-label: content(); }
+h1.rt { border:0; padding:0; bookmark-level:2 }
+.thead { border-bottom:1.5pt solid #111; padding-bottom:9pt; }
+.meta { font:10.5pt/13pt 'Source Sans 3'; color:#444; margin-top:4pt; }
+.meta + .desc, .desc { margin-top:8pt }
+.desc { font-style:italic; color:#333; font-size:11.5pt; line-height:15pt; }
+.desc i { font-style:italic }
+.meta + .meta { margin-top:0 }
+.card { display:block; border:1.5pt solid #111; border-radius:3pt; padding:9pt 15.6pt 9pt 14.1pt; margin-top:7.2pt; }
+h1 + .card { margin-top:14pt }
+.ct1 { display:block; font:14.5pt/18.5pt 'Lora'; }
+.ct2 { display:block; font:10pt/14.3pt 'Source Sans 3'; letter-spacing:1pt; color:#555; }
+.rows { margin-top:11.5pt }
+.row { display:block; font:12.5pt/16pt 'Lora'; padding:6.4pt 3pt; border-bottom:1pt solid #ccc; }
+.az .row { font-size:11pt; line-height:14.3pt; padding:4pt 3pt; }
+.sec { font:700 10.5pt/15pt 'Source Sans 3'; letter-spacing:1.3pt; text-transform:uppercase; border-bottom:1pt solid #aaa; padding-bottom:3.8pt; margin-top:14pt; break-after:avoid; }
+.grp { font:700 11.5pt/15pt "Source Sans 3"; margin:9.9pt 0 7.5pt; break-after:avoid; }
+.sec + .grp { margin-top:10pt }
+ul.ing, ol.steps, ul.notes { list-style:none; margin:0; padding:0 }
+ul.ing { margin-top:4pt }
+ul.ing li { position:relative; padding-left:20.2pt; line-height:15pt; margin-bottom:2.8pt; break-inside:avoid }
+ul.ing li:before { content:'□'; position:absolute; left:0; top:1pt; font:10.5pt/15pt 'DejaVu Sans'; color:#444 }
+ol.steps { margin-top:4.8pt }
+ol.steps li { position:relative; padding-left:26pt; line-height:16.3pt; margin-bottom:4.3pt; orphans:2; widows:2 }
+ol.steps .n { position:absolute; left:0; top:0; font:700 11.5pt/16.3pt 'Source Sans 3' }
+.fig { margin:6pt 0 2pt }
+.fig img { display:block }
+ul.notes { margin-top:5pt }
+ul.notes li { position:relative; padding-left:15.9pt; line-height:15.7pt; margin-bottom:0.5pt; orphans:2; widows:2 }
+ul.notes li:before { content:'•'; position:absolute; left:7pt; }
+b { font-weight:700 }
+.pnrow { display:flex; margin:20pt 15.3pt 0; break-inside:avoid; gap:7.2pt }
+.pn, .mid { border:1pt solid #777; border-radius:3pt; font:10pt/14.3pt 'Source Sans 3'; letter-spacing:1pt; padding:5.7pt 12.4pt; text-align:center; color:#111; white-space:nowrap }
+.mid { flex:1 }
+.pn.off { border-color:#ddd; color:#bbb }
+/* cover */
+.cover { height:587.52pt; position:relative; text-align:center; page-break-after:always }
+.orn { position:absolute; top:94pt; left:0; right:0; font:22pt/32pt 'Noto Serif CJK JP'; color:#333 }
+.ct { position:absolute; top:152pt; left:0; right:0; font:600 44pt/45pt 'Lora'; margin:0; padding:0; border:0; bookmark-level:1 }
+.crule { position:absolute; top:319.2pt; left:171.6pt; width:97.4pt; height:1.1pt; background:#111 }
+.sub { position:absolute; top:331pt; left:0; right:0; font:italic 14pt/20pt 'Lora'; color:#333 }
+.cnt { position:absolute; top:364pt; left:0; right:0; font:10pt/16pt 'Source Sans 3'; letter-spacing:2.5pt; color:#555 }
+.open { position:absolute; top:430.8pt; left:142.8pt; width:152.4pt; height:37.4pt; border:1.5pt solid #111; font:11pt/15.6pt 'Source Sans 3'; letter-spacing:1.5pt; color:#111 }
+.foot { position:absolute; top:539pt; left:0; right:0; font:9pt/13pt 'Source Sans 3'; color:#666 }

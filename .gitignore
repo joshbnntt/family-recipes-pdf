@@ -1,0 +1,4 @@
+out.pdf
+book.html
+*.pdf
+__pycache__/

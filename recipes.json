@@ -1,0 +1,3070 @@
+{
+ "recipes": [
+  {
+   "title": "Chicken Pot Pie Soup",
+   "meta": [
+    "from happilyunprocessed.com"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "6 Tbsp unsalted butter"
+    },
+    {
+     "t": "i",
+     "html": "1 cup onion, chopped"
+    },
+    {
+     "t": "i",
+     "html": "2 carrots, chopped"
+    },
+    {
+     "t": "i",
+     "html": "2 celery sticks, chopped"
+    },
+    {
+     "t": "i",
+     "html": "3 garlic cloves, minced"
+    },
+    {
+     "t": "i",
+     "html": "⅓ cup flour"
+    },
+    {
+     "t": "i",
+     "html": "5 cups chicken stock"
+    },
+    {
+     "t": "i",
+     "html": "¾ tsp sea salt"
+    },
+    {
+     "t": "i",
+     "html": "½ tsp black pepper"
+    },
+    {
+     "t": "i",
+     "html": "1 lb Yukon Gold potatoes, peeled and sliced into ¼″ pieces"
+    },
+    {
+     "t": "i",
+     "html": "4 cups cooked chicken, shredded"
+    },
+    {
+     "t": "i",
+     "html": "1 cup frozen peas"
+    },
+    {
+     "t": "i",
+     "html": "1 cup corn"
+    },
+    {
+     "t": "i",
+     "html": "½ cup half and half cream"
+    },
+    {
+     "t": "i",
+     "html": "1 bay leaf"
+    },
+    {
+     "t": "i",
+     "html": "¼ cup parsley, finely chopped, plus more for garnish"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Melt the butter in a large stock pot or Dutch oven. Add the onion, celery and carrots. Sauté 4–5 minutes over low/medium heat until they begin to soften. Add the garlic and cook another 30 seconds."
+    },
+    {
+     "t": "s",
+     "html": "Add the flour and stir to combine. Continue cooking and stirring for 1–2 minutes."
+    },
+    {
+     "t": "s",
+     "html": "Slowly add the chicken stock and whisk to break up any lumps. Add the salt, pepper and bay leaf."
+    },
+    {
+     "t": "s",
+     "html": "Add the potatoes and simmer 10–12 minutes, or until just tender."
+    },
+    {
+     "t": "s",
+     "html": "Add the frozen peas and corn. Bring back to a simmer, then add the half and half and finally the cooked shredded chicken."
+    },
+    {
+     "t": "s",
+     "html": "Cook another 10 minutes, or until the soup is hot and the chicken is heated through."
+    },
+    {
+     "t": "s",
+     "html": "Garnish with fresh parsley."
+    }
+   ],
+   "notes": [
+    "To make this even faster, omit the fresh carrot and buy a frozen bag of mixed veggies."
+   ],
+   "cat": "Soups & Chili",
+   "sort": "chicken pot pie soup"
+  },
+  {
+   "title": "Creamy Tortellini Soup",
+   "meta": [],
+   "desc": [
+    "<i>A crowd-pleaser that feels festive and sophisticated but is very easy to maintain. Slow cooker.</i>"
+   ],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1 lb ground Italian sausage (browned before adding)"
+    },
+    {
+     "t": "i",
+     "html": "1 bag (about 20 oz) refrigerated cheese tortellini"
+    },
+    {
+     "t": "i",
+     "html": "4 cups chicken broth"
+    },
+    {
+     "t": "i",
+     "html": "2 cans (14 oz) diced tomatoes"
+    },
+    {
+     "t": "i",
+     "html": "1 block (8 oz) cream cheese, cubed"
+    },
+    {
+     "t": "i",
+     "html": "2 cups fresh spinach"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Add the browned sausage, broth, and tomatoes to the crock pot. Cook on low for 4–5 hours."
+    },
+    {
+     "t": "s",
+     "html": "About 30 minutes before you want to start eating, stir in the cream cheese and tortellini."
+    },
+    {
+     "t": "s",
+     "html": "Add the spinach at the very end, until it wilts."
+    }
+   ],
+   "notes": [
+    "This soup stays delicious on the “Warm” setting for hours."
+   ],
+   "cat": "Soups & Chili",
+   "sort": "creamy tortellini soup"
+  },
+  {
+   "title": "Minestrone Soup",
+   "meta": [],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "Carrots, onion, celery"
+    },
+    {
+     "t": "i",
+     "html": "Oil"
+    },
+    {
+     "t": "i",
+     "html": "Ground meat"
+    },
+    {
+     "t": "i",
+     "html": "Minced garlic"
+    },
+    {
+     "t": "i",
+     "html": "Italian seasoning"
+    },
+    {
+     "t": "i",
+     "html": "2 tbsp tomato paste"
+    },
+    {
+     "t": "i",
+     "html": "1 jar pasta sauce"
+    },
+    {
+     "t": "i",
+     "html": "6 cups beef broth"
+    },
+    {
+     "t": "i",
+     "html": "2 cans beans"
+    },
+    {
+     "t": "i",
+     "html": "1 bay leaf"
+    },
+    {
+     "t": "i",
+     "html": "1 cup pasta"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Cook the carrots, onion and celery down with oil."
+    },
+    {
+     "t": "s",
+     "html": "Add the ground meat."
+    },
+    {
+     "t": "s",
+     "html": "Add the garlic, Italian seasoning, tomato paste, pasta sauce, beef broth, beans and bay leaf, and simmer."
+    },
+    {
+     "t": "s",
+     "html": "Add the pasta."
+    }
+   ],
+   "notes": [],
+   "cat": "Soups & Chili",
+   "sort": "minestrone soup"
+  },
+  {
+   "title": "Olive Garden Chicken Gnocchi Soup",
+   "meta": [
+    "Prep 15 min · Cook 20 min · Total 35 min · Serves 6 bowls · Dutch oven"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1 tbsp olive oil"
+    },
+    {
+     "t": "i",
+     "html": "1 tbsp unsalted butter (⅛ stick)"
+    },
+    {
+     "t": "i",
+     "html": "½ white onion, diced"
+    },
+    {
+     "t": "i",
+     "html": "1 carrot, peeled and diced"
+    },
+    {
+     "t": "i",
+     "html": "1 rib celery, chopped"
+    },
+    {
+     "t": "i",
+     "html": "3 cloves garlic, minced"
+    },
+    {
+     "t": "i",
+     "html": "4 cups low-sodium chicken broth"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp dried thyme"
+    },
+    {
+     "t": "i",
+     "html": "Kosher salt, to taste"
+    },
+    {
+     "t": "i",
+     "html": "Ground black pepper, to taste"
+    },
+    {
+     "t": "i",
+     "html": "16 oz potato gnocchi"
+    },
+    {
+     "t": "i",
+     "html": "2 cups half-and-half"
+    },
+    {
+     "t": "i",
+     "html": "1 cup fresh spinach, roughly chopped"
+    },
+    {
+     "t": "i",
+     "html": "2 cups cooked chicken, shredded (or chopped)"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "<b>Sauté the onion.</b> Heat the oil and butter in a large Dutch oven over medium heat. Add the onion and cook until softened, about 5 minutes."
+    },
+    {
+     "t": "s",
+     "html": "<b>Add aromatics.</b> Stir in the carrot and celery and cook until softened, another 5 minutes. Add the garlic and cook until fragrant, about 1 minute."
+    },
+    {
+     "t": "s",
+     "html": "<b>Simmer broth.</b> Add the chicken broth, thyme, salt, and pepper; bring to a low boil."
+    },
+    {
+     "t": "s",
+     "html": "<b>Cook gnocchi.</b> Stir in the gnocchi and cook until tender, about 3–5 minutes."
+    },
+    {
+     "t": "s",
+     "html": "<b>Combine and warm.</b> Stir in the half-and-half, shredded chicken, and spinach. Cook until warmed through, another 5–7 minutes."
+    },
+    {
+     "t": "s",
+     "html": "<b>Serve.</b> Taste, adjust seasoning as needed, and serve hot."
+    }
+   ],
+   "notes": [],
+   "cat": "Soups & Chili",
+   "sort": "olive garden chicken gnocchi soup"
+  },
+  {
+   "title": "Slow Cooker Taco Spice Chili",
+   "meta": [
+    "Serves 10–12 · from Sally’s Baking Addiction"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "2 tsp olive oil"
+    },
+    {
+     "t": "i",
+     "html": "2 lb 92–97% lean ground turkey (or beef)"
+    },
+    {
+     "t": "i",
+     "html": "4 Tbsp taco seasoning, divided (2 standard packets, or make your own)"
+    },
+    {
+     "t": "i",
+     "html": "2 (14 oz) cans petite diced tomatoes, drained"
+    },
+    {
+     "t": "i",
+     "html": "1 (7 or 8 oz) can tomato sauce"
+    },
+    {
+     "t": "i",
+     "html": "2 cups chicken broth (reduced sodium)"
+    },
+    {
+     "t": "i",
+     "html": "1 large sweet potato, peeled and diced"
+    },
+    {
+     "t": "i",
+     "html": "½ cup yellow onion, diced"
+    },
+    {
+     "t": "i",
+     "html": "1 large green bell pepper, diced"
+    },
+    {
+     "t": "i",
+     "html": "1 (14 oz) can corn, drained and rinsed (or 1 package frozen corn)"
+    },
+    {
+     "t": "i",
+     "html": "1 (14 oz) can black beans, drained and rinsed"
+    },
+    {
+     "t": "i",
+     "html": "1 small jalapeño, minced (remove seeds and ribs)"
+    },
+    {
+     "t": "i",
+     "html": "1 Tbsp ground cumin"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp chili powder"
+    },
+    {
+     "t": "i",
+     "html": "½ tsp salt"
+    },
+    {
+     "t": "i",
+     "html": "1 hour before finishing: ½ cup uncooked quinoa"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Heat the oil in a large skillet over medium heat. Once hot, add the ground meat. Cook 4 minutes, then add 2 Tbsp of the taco seasoning. Break the meat up as it cooks and cook completely, about 4–5 more minutes."
+    },
+    {
+     "t": "s",
+     "html": "Transfer the cooked meat to a 5-quart or larger slow cooker. Add everything else except the quinoa, including the remaining taco seasoning. Stir to combine. Cook on low for 7 hours or on high for 4 hours."
+    },
+    {
+     "t": "s",
+     "html": "Stir in the quinoa. Cook 1 more hour on low or 30 more minutes on high."
+    },
+    {
+     "t": "s",
+     "html": "Serve warm, topped with chopped green onion, shredded cheese, and/or sour cream. Great alongside cornbread."
+    }
+   ],
+   "notes": [
+    "Leftovers keep up to a week in the refrigerator; reheat in the microwave.",
+    "Freezes beautifully up to 3 months. Thaw overnight in the fridge and heat in a large pot over medium heat for 20–30 minutes."
+   ],
+   "cat": "Soups & Chili",
+   "sort": "slow cooker taco spice chili"
+  },
+  {
+   "title": "Baked Ziti",
+   "meta": [
+    "from midgetmomma.com"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1 pound ziti noodles"
+    },
+    {
+     "t": "i",
+     "html": "24 ounces pasta sauce"
+    },
+    {
+     "t": "i",
+     "html": "3 cups shredded mozzarella cheese"
+    },
+    {
+     "t": "i",
+     "html": "15 ounces ricotta cheese"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Preheat oven to 350°."
+    },
+    {
+     "t": "s",
+     "html": "Cook the ziti in a large pot according to the package and drain. Pour the noodles back into the pot."
+    },
+    {
+     "t": "s",
+     "html": "In a large bowl, mix half the mozzarella, the full container of ricotta, and the pasta sauce."
+    },
+    {
+     "t": "s",
+     "html": "Pour the ziti into the bowl with the mixture and mix well."
+    },
+    {
+     "t": "s",
+     "html": "Spray a large baking dish with nonstick spray and pour the pasta into it."
+    },
+    {
+     "t": "s",
+     "html": "Sprinkle the remaining mozzarella on top."
+    },
+    {
+     "t": "s",
+     "html": "Bake at 350° for 20 minutes."
+    }
+   ],
+   "notes": [],
+   "cat": "Main Dishes",
+   "sort": "baked ziti"
+  },
+  {
+   "title": "Chicken Ranch Casserole",
+   "meta": [],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "2 lb chicken, cooked and cubed"
+    },
+    {
+     "t": "i",
+     "html": "1 box (10 oz) rotini noodles"
+    },
+    {
+     "t": "i",
+     "html": "3 cloves garlic, minced"
+    },
+    {
+     "t": "i",
+     "html": "2 tbsp flour"
+    },
+    {
+     "t": "i",
+     "html": "1 cup milk (2%)"
+    },
+    {
+     "t": "i",
+     "html": "¾ cup ranch dressing"
+    },
+    {
+     "t": "i",
+     "html": "3 tbsp butter"
+    },
+    {
+     "t": "i",
+     "html": "2 cups Mexican cheese blend"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Cook the chicken thoroughly (covered in the oven at 375° for 45 minutes; time varies with size and thickness)."
+    },
+    {
+     "t": "s",
+     "html": "During the last 10 minutes of the chicken cooking, cook the noodles per the package directions. Set aside."
+    },
+    {
+     "t": "s",
+     "html": "Chop the chicken into bits. Mince the garlic. Preheat the oven to 350°."
+    },
+    {
+     "t": "s",
+     "html": "Cook the garlic and butter just until melted (don’t brown). Toss in the chicken and flour and cook about 1 minute. Add the milk and ranch and mix over medium/ low heat for 2–3 minutes until slightly thickened."
+    },
+    {
+     "t": "s",
+     "html": "Add 1 cup of the cheese and mix everything thoroughly. Fold in the noodles."
+    },
+    {
+     "t": "s",
+     "html": "Pour into a large casserole dish and top with the remaining cup of cheese. Bake 15 minutes at 350° until the cheese is nicely melted."
+    }
+   ],
+   "notes": [],
+   "cat": "Main Dishes",
+   "sort": "chicken ranch casserole"
+  },
+  {
+   "title": "Crockpot Chicken Meals",
+   "meta": [],
+   "desc": [
+    "<i>Six easy slow-cooker chicken dinners. Each one: chicken plus the ingredients below, cooked on low for the time shown.</i>"
+   ],
+   "ing": [
+    {
+     "t": "h",
+     "html": "Teriyaki · low 4–6 hrs"
+    },
+    {
+     "t": "i",
+     "html": "Chicken"
+    },
+    {
+     "t": "i",
+     "html": "1 bottle teriyaki sauce"
+    },
+    {
+     "t": "i",
+     "html": "1 c water"
+    },
+    {
+     "t": "i",
+     "html": "⅔ c brown sugar"
+    },
+    {
+     "t": "i",
+     "html": "3 cloves garlic"
+    },
+    {
+     "t": "h",
+     "html": "Buffalo Ranch · low 6–8 hrs"
+    },
+    {
+     "t": "i",
+     "html": "Chicken"
+    },
+    {
+     "t": "i",
+     "html": "3 Tbsp olive oil"
+    },
+    {
+     "t": "i",
+     "html": "2 Tbsp red wine vinegar"
+    },
+    {
+     "t": "i",
+     "html": "1 packet taco seasoning"
+    },
+    {
+     "t": "i",
+     "html": "1 packet ranch seasoning"
+    },
+    {
+     "t": "h",
+     "html": "Barbecue · low 4–6 hrs"
+    },
+    {
+     "t": "i",
+     "html": "Chicken"
+    },
+    {
+     "t": "i",
+     "html": "1 bottle barbecue sauce"
+    },
+    {
+     "t": "h",
+     "html": "Lemon Garlic · low 4–6 hrs"
+    },
+    {
+     "t": "i",
+     "html": "Chicken"
+    },
+    {
+     "t": "i",
+     "html": "2 Tbsp garlic"
+    },
+    {
+     "t": "i",
+     "html": "¼ c olive oil"
+    },
+    {
+     "t": "i",
+     "html": "1 Tbsp parsley"
+    },
+    {
+     "t": "i",
+     "html": "2 Tbsp lemon juice"
+    },
+    {
+     "t": "h",
+     "html": "Italian · low 4–6 hrs"
+    },
+    {
+     "t": "i",
+     "html": "Chicken"
+    },
+    {
+     "t": "i",
+     "html": "1 bottle Italian dressing"
+    },
+    {
+     "t": "h",
+     "html": "Honey Mustard · low 4–6 hrs"
+    },
+    {
+     "t": "i",
+     "html": "Chicken"
+    },
+    {
+     "t": "i",
+     "html": "1 bottle honey mustard BBQ sauce"
+    }
+   ],
+   "steps": [],
+   "notes": [
+    "Judah cookies: instructions are in the phone memos."
+   ],
+   "cat": "Main Dishes",
+   "sort": "crockpot chicken meals"
+  },
+  {
+   "title": "The Easiest Vegetable Stir Fry",
+   "meta": [
+    "Prep 10 min · Cook 5 min · Total 15 min · Serves 6 · from Alyssa Rivers"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1 tablespoon olive oil"
+    },
+    {
+     "t": "i",
+     "html": "1 red bell pepper, sliced"
+    },
+    {
+     "t": "i",
+     "html": "1 yellow bell pepper, sliced"
+    },
+    {
+     "t": "i",
+     "html": "1 cup sugar snap peas"
+    },
+    {
+     "t": "i",
+     "html": "1 cup carrots, sliced"
+    },
+    {
+     "t": "i",
+     "html": "1 cup mushrooms, sliced"
+    },
+    {
+     "t": "i",
+     "html": "2 cups broccoli"
+    },
+    {
+     "t": "i",
+     "html": "1 cup baby corn"
+    },
+    {
+     "t": "i",
+     "html": "½ cup water chestnuts"
+    },
+    {
+     "t": "i",
+     "html": "¼ cup soy sauce"
+    },
+    {
+     "t": "i",
+     "html": "3 garlic cloves, minced"
+    },
+    {
+     "t": "i",
+     "html": "3 tablespoons brown sugar"
+    },
+    {
+     "t": "i",
+     "html": "1 teaspoon sesame oil"
+    },
+    {
+     "t": "i",
+     "html": "½ cup chicken broth"
+    },
+    {
+     "t": "i",
+     "html": "1 tablespoon cornstarch"
+    },
+    {
+     "t": "i",
+     "html": "Chopped green onions and sesame seeds, for garnish (optional)"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Heat 1 tablespoon olive oil over medium-high heat in a wok or large skillet. Add the bell peppers, peas, carrots, mushrooms, broccoli, baby corn, and water chestnuts. Sauté 2–3 minutes until the veggies are almost tender."
+    },
+    {
+     "t": "s",
+     "html": "In a small bowl, whisk together the soy sauce, garlic, brown sugar, sesame oil, chicken broth, and cornstarch."
+    },
+    {
+     "t": "s",
+     "html": "Pour over the veggies and cook until the sauce has thickened. Garnish with green onions and sesame seeds if desired."
+    }
+   ],
+   "notes": [],
+   "cat": "Main Dishes",
+   "sort": "easiest vegetable stir fry"
+  },
+  {
+   "title": "Freezer Meals (Slow Cooker)",
+   "meta": [],
+   "desc": [
+    "<i>Four freezer-to-slow-cooker dinners, from a handwritten list.</i>"
+   ],
+   "ing": [
+    {
+     "t": "h",
+     "html": "1 · Pot Roast"
+    },
+    {
+     "t": "i",
+     "html": "Roast"
+    },
+    {
+     "t": "i",
+     "html": "Carrots / potatoes"
+    },
+    {
+     "t": "i",
+     "html": "2–3 bouillon cubes"
+    },
+    {
+     "t": "i",
+     "html": "Onion"
+    },
+    {
+     "t": "i",
+     "html": "Italian salad dressing mix"
+    },
+    {
+     "t": "i",
+     "html": "½ c apple juice"
+    },
+    {
+     "t": "h",
+     "html": "2 · Sweet Pork (for enchiladas)"
+    },
+    {
+     "t": "i",
+     "html": "Pork tenderloins"
+    },
+    {
+     "t": "i",
+     "html": "1 can green chilis"
+    },
+    {
+     "t": "i",
+     "html": "1 can red enchilada sauce"
+    },
+    {
+     "t": "i",
+     "html": "Salt / pepper / garlic powder / onion powder, to taste"
+    },
+    {
+     "t": "i",
+     "html": "½ c brown sugar"
+    },
+    {
+     "t": "i",
+     "html": "Half bottle (about 10 oz) Dr Pepper"
+    },
+    {
+     "t": "h",
+     "html": "3 · Chicken Curry · low 6–8 hrs"
+    },
+    {
+     "t": "i",
+     "html": "½ onion"
+    },
+    {
+     "t": "i",
+     "html": "3 russet potatoes, diced"
+    },
+    {
+     "t": "i",
+     "html": "Chicken, diced"
+    },
+    {
+     "t": "i",
+     "html": "2 Tbsp garlic, minced"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp sugar"
+    },
+    {
+     "t": "i",
+     "html": "2 Tbsp green curry paste (yellow is more mild)"
+    },
+    {
+     "t": "i",
+     "html": "1 Tbsp ginger"
+    },
+    {
+     "t": "i",
+     "html": "1 Tbsp curry powder"
+    },
+    {
+     "t": "i",
+     "html": "4½ tsp soy sauce"
+    },
+    {
+     "t": "i",
+     "html": "1 can coconut milk"
+    },
+    {
+     "t": "i",
+     "html": "3 c chicken broth"
+    },
+    {
+     "t": "h",
+     "html": "4 · Honey Garlic Pork Chops"
+    },
+    {
+     "t": "i",
+     "html": "Pork chops (boneless)"
+    },
+    {
+     "t": "i",
+     "html": "⅛ c coconut aminos"
+    },
+    {
+     "t": "i",
+     "html": "¼ c honey"
+    },
+    {
+     "t": "i",
+     "html": "Salt / pepper"
+    },
+    {
+     "t": "i",
+     "html": "3 cloves garlic, minced"
+    },
+    {
+     "t": "i",
+     "html": "½ c ketchup"
+    }
+   ],
+   "steps": [],
+   "notes": [
+    "The curry card is handwritten with a few overwritten amounts (soy sauce, curry powder, broth); double-check those before cooking."
+   ],
+   "cat": "Main Dishes",
+   "sort": "freezer meals (slow cooker)"
+  },
+  {
+   "title": "Gina’s Meat Loaf",
+   "meta": [],
+   "desc": [
+    "<i>Oven meatloaf, written from memory.</i>"
+   ],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1½–2 lbs extra-lean ground beef or chuck"
+    },
+    {
+     "t": "i",
+     "html": "¼ cup onion, chopped very small (sometimes cooked in a little butter until clear, to make it tender)"
+    },
+    {
+     "t": "i",
+     "html": "1½ tsp salt"
+    },
+    {
+     "t": "i",
+     "html": "1½ tsp black pepper"
+    },
+    {
+     "t": "i",
+     "html": "2 Tbsp Worcestershire sauce"
+    },
+    {
+     "t": "i",
+     "html": "½ cup ketchup or small can tomato sauce"
+    },
+    {
+     "t": "i",
+     "html": "½ sleeve crushed saltines or favorite cracker"
+    },
+    {
+     "t": "i",
+     "html": "1–2 eggs, lightly beaten"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Preheat the oven to 350°."
+    },
+    {
+     "t": "s",
+     "html": "If cooking the onion first, put it in a skillet with melted butter for about five minutes. Sometimes add a little minced garlic too. Remove from heat and season with salt and pepper."
+    },
+    {
+     "t": "s",
+     "html": "In a large bowl, mix the onion, garlic, beef, crushed crackers, egg, Worcestershire, and tomato sauce or ketchup. Thin rubber gloves help: knead it all together by hand and form a nice loaf shape. It should be moist, but not soggy. If needed, add a little milk, a few more crackers, or dried bread crumbs."
+    },
+    {
+     "t": "s",
+     "html": "Transfer the loaf to a metal or glass loaf pan (lining with foil makes cleanup easier)."
+    },
+    {
+     "t": "s",
+     "html": "Bake uncovered 40 minutes. Raise the oven to 400° and continue baking about 15 minutes, to an internal temperature of 160°. Pour off excess fat before the last 15 minutes."
+    },
+    {
+     "t": "s",
+     "html": "After the 15 minutes at 400°, spread ketchup over the top and cook another 10 minutes."
+    }
+   ],
+   "notes": [
+    "Some people mix a little tomato sauce, brown sugar and ketchup for the topping, for a sweeter coating.",
+    "For Judah: leave out the eggs and substitute “flax eggs” or similar. Don’t thin it with milk; use tomato sauce instead. The Worcestershire can be left out (it only adds flavor)."
+   ],
+   "cat": "Main Dishes",
+   "sort": "gina’s meat loaf"
+  },
+  {
+   "title": "Grilled Chicken Marinade",
+   "meta": [
+    "from Food.com"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "¼ cup cider vinegar"
+    },
+    {
+     "t": "i",
+     "html": "3 tablespoons whole-grain mustard"
+    },
+    {
+     "t": "i",
+     "html": "3 cloves garlic, peeled and minced"
+    },
+    {
+     "t": "i",
+     "html": "1 lime, juiced"
+    },
+    {
+     "t": "i",
+     "html": "½ lemon, juiced"
+    },
+    {
+     "t": "i",
+     "html": "½ cup brown sugar"
+    },
+    {
+     "t": "i",
+     "html": "1½ teaspoons salt"
+    },
+    {
+     "t": "i",
+     "html": "6 tablespoons olive oil"
+    },
+    {
+     "t": "i",
+     "html": "Ground black pepper"
+    },
+    {
+     "t": "i",
+     "html": "6 boneless chicken breast halves"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "In a large, non-reactive container, whisk together the cider vinegar through the salt."
+    },
+    {
+     "t": "s",
+     "html": "Whisk in the olive oil and pepper."
+    },
+    {
+     "t": "s",
+     "html": "Place the chicken in the mixture. Cover and marinate in the fridge 8 hours or overnight."
+    },
+    {
+     "t": "s",
+     "html": "Remove the chicken from the marinade just before you turn on your grill or broiler, to let it come up a few degrees. Discard the marinade."
+    },
+    {
+     "t": "s",
+     "html": "Lightly oil your grill or broiler pan."
+    },
+    {
+     "t": "s",
+     "html": "Grill or broil about 10 minutes per side. ‹ PREVMAIN DISHESNEXT ›"
+    }
+   ],
+   "notes": [],
+   "cat": "Main Dishes",
+   "sort": "grilled chicken marinade"
+  },
+  {
+   "title": "Instant Pot Chicken Carnitas",
+   "meta": [
+    "Prep 10 min · Cook 20 min · Total 30 min · Serves 6 · from Saucy Kitchen"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1 tablespoon cumin"
+    },
+    {
+     "t": "i",
+     "html": "1 tablespoon oregano"
+    },
+    {
+     "t": "i",
+     "html": "1 teaspoon salt"
+    },
+    {
+     "t": "i",
+     "html": "1 teaspoon black pepper"
+    },
+    {
+     "t": "i",
+     "html": "1 teaspoon chili powder"
+    },
+    {
+     "t": "i",
+     "html": "1 tablespoon olive oil"
+    },
+    {
+     "t": "i",
+     "html": "1 medium onion, chopped"
+    },
+    {
+     "t": "i",
+     "html": "4 cloves garlic, minced"
+    },
+    {
+     "t": "i",
+     "html": "¼ cup (60 ml) pineapple juice or orange juice"
+    },
+    {
+     "t": "i",
+     "html": "¼ cup (60 ml) lime juice"
+    },
+    {
+     "t": "i",
+     "html": "¼ cup chicken stock (low sodium)"
+    },
+    {
+     "t": "i",
+     "html": "1 pound boneless, skinless chicken breasts"
+    },
+    {
+     "t": "i",
+     "html": "Fresh cilantro, for topping"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Mix the cumin, oregano, salt, pepper and chili powder together in a small bowl."
+    },
+    {
+     "t": "s",
+     "html": "Add the olive oil to the Instant Pot and press “Sauté.” Once the oil is warm, add the onion. Stir and cook until fragrant and soft, about 3 minutes. Add the garlic and stir another minute."
+    },
+    {
+     "t": "s",
+     "html": "Stir in the pineapple juice, lime juice, chicken stock and spice blend. Add the chicken breasts and stir to coat."
+    },
+    {
+     "t": "s",
+     "html": "Press “Keep Warm/Cancel” to stop the sauté function. Secure the lid with the steam valve closed. Press “Manual” or “Pressure Cook” and set the timer to 8 minutes."
+    },
+    {
+     "t": "s",
+     "html": "When the time is up, let it keep warm for 10 minutes before releasing the steam valve."
+    },
+    {
+     "t": "s",
+     "html": "Once the steam has fully released, remove the lid and use a couple of forks to shred the chicken."
+    }
+   ],
+   "notes": [
+    "The saved screenshots end at step 6; see the Saucy Kitchen original for serving ideas."
+   ],
+   "cat": "Main Dishes",
+   "sort": "instant pot chicken carnitas"
+  },
+  {
+   "title": "Uncle Nick’s Meatballs",
+   "meta": [
+    "Makes about 25 meatballs"
+   ],
+   "desc": [
+    "<i>Modified from Dom’s Mom’s Meatball Recipe.</i>"
+   ],
+   "ing": [
+    {
+     "t": "i",
+     "html": "2 lbs ground sirloin"
+    },
+    {
+     "t": "i",
+     "html": "½ lb ground pork"
+    },
+    {
+     "t": "i",
+     "html": "½ lb sweet sausage"
+    },
+    {
+     "t": "i",
+     "html": "2 cups Italian-flavored bread crumbs"
+    },
+    {
+     "t": "i",
+     "html": "2 cups bread crumbs (or bread)"
+    },
+    {
+     "t": "i",
+     "html": "6 eggs"
+    },
+    {
+     "t": "i",
+     "html": "1 cup milk"
+    },
+    {
+     "t": "i",
+     "html": "1 cup freshly chopped parsley"
+    },
+    {
+     "t": "i",
+     "html": "½ cup grated Parmesan cheese"
+    },
+    {
+     "t": "i",
+     "html": "2 tablespoons olive oil"
+    },
+    {
+     "t": "i",
+     "html": "4 cloves garlic, chopped very fine"
+    },
+    {
+     "t": "i",
+     "html": "1 large onion, minced"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp Frank’s Hot Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Place all ingredients in a large bowl and mix thoroughly. Let stand ½ hour."
+    },
+    {
+     "t": "s",
+     "html": "Shape into medium-size meatballs."
+    },
+    {
+     "t": "s",
+     "html": "Fry gently in olive oil until lightly browned, or place on foil on a cookie sheet and bake ½ hour at 350°. (Or bake at 450° for 20 minutes more until brown.)"
+    },
+    {
+     "t": "s",
+     "html": "Gently place in your own hot spaghetti sauce and cook on medium-low heat for 1 hour."
+    }
+   ],
+   "notes": [
+    "What Nick does: quadruple the recipe (about 100 meatballs) and bake on large Teflon pans. After they’re baked and cooled, put twenty at a time in large Ziploc bags and freeze, ready anytime."
+   ],
+   "cat": "Main Dishes",
+   "sort": "nick’s meatballs"
+  },
+  {
+   "title": "Oven Roasted Turkey",
+   "meta": [
+    "12–20 lb turkey · Roast at 325°F · from Tastes Better From Scratch"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "h",
+     "html": "Equipment"
+    },
+    {
+     "t": "i",
+     "html": "Instant-read digital thermometer"
+    },
+    {
+     "t": "i",
+     "html": "Disposable roasting pan"
+    },
+    {
+     "t": "h",
+     "html": "Turkey"
+    },
+    {
+     "t": "i",
+     "html": "1 turkey, 12–20 pounds"
+    },
+    {
+     "t": "i",
+     "html": "1 onion, peeled and quartered"
+    },
+    {
+     "t": "i",
+     "html": "1 lemon, quartered"
+    },
+    {
+     "t": "i",
+     "html": "1 apple (your favorite kind), quartered"
+    },
+    {
+     "t": "i",
+     "html": ".75 oz container fresh rosemary"
+    },
+    {
+     "t": "i",
+     "html": ".75 oz container fresh thyme"
+    },
+    {
+     "t": "i",
+     "html": ".75 oz container fresh sage"
+    },
+    {
+     "t": "h",
+     "html": "Herb butter"
+    },
+    {
+     "t": "i",
+     "html": "1 cup unsalted butter, softened"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp salt"
+    },
+    {
+     "t": "i",
+     "html": "½ tsp freshly ground black pepper"
+    },
+    {
+     "t": "i",
+     "html": "6–8 cloves garlic, minced"
+    },
+    {
+     "t": "i",
+     "html": "Fresh chopped herbs (from above)"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "If frozen: thaw in the fridge, 24 hours for every 5 pounds of turkey. Give yourself 1 extra day to be safe."
+    },
+    {
+     "t": "s",
+     "html": "Remove the thawed turkey from the fridge 1 hour before roasting, to let it come to room temperature."
+    },
+    {
+     "t": "s",
+     "html": "Adjust the oven rack so the turkey sits in the center. Preheat the oven to 325°F."
+    },
+    {
+     "t": "s",
+     "html": "Make the herb butter: combine room-temperature butter, garlic, salt, pepper, 1 Tbsp chopped rosemary, 1 Tbsp chopped thyme, and ½ Tbsp chopped sage. (Use the remaining fresh herbs inside the cavity.)"
+    },
+    {
+     "t": "s",
+     "html": "Remove the neck and giblets from the cavities (save for gravy or discard). Pat the turkey very dry with paper towels."
+    },
+    {
+     "t": "s",
+     "html": "Season the cavity with salt and pepper. Stuff with the lemon, onion, apple and leftover herbs."
+    },
+    {
+     "t": "s",
+     "html": "Loosen and lift the skin above the breasts and smooth a few tablespoons of herb butter underneath."
+    },
+    {
+     "t": "s",
+     "html": "Tuck the wings underneath and set the turkey on a roasting rack inside the roasting pan."
+    },
+    {
+     "t": "s",
+     "html": "Microwave the remaining herb butter 30 seconds, just until really softened. Brush it all over the outside of the turkey, legs and wings."
+    },
+    {
+     "t": "s",
+     "html": "Roast at 325°F about 13–15 minutes per pound, or until the internal temperature (middle of thigh and breast) reaches about 165°. (Pull it at 160°, tent with foil, and let it rest; it will finish cooking to 165°.)"
+    },
+    {
+     "t": "s",
+     "html": "Check about halfway through. Once the skin is golden brown, cover the top with foil to protect the breast. Or start tented and remove the foil for the last hour to brown."
+    },
+    {
+     "t": "s",
+     "html": "Rest 20–30 minutes before carving."
+    },
+    {
+     "t": "s",
+     "html": "Reserve the drippings and juices in the pan for turkey gravy."
+    }
+   ],
+   "notes": [
+    "<b>Herbs:</b> to substitute dried, use 1 tsp dried per 1 Tbsp fresh chopped.",
+    "<b>Disposable roasting pan:</b> place chopped vegetables on the bottom as a rack (4–5 celery ribs and 4 large carrots). They flavor the drippings, but don’t eat them or use them in gravy.",
+    "<b>Convection oven:</b> same method, but start checking after 2 hours; it cooks faster.",
+    "<b>Electric roaster:</b> directions stay the same."
+   ],
+   "cat": "Main Dishes",
+   "sort": "oven roasted turkey"
+  },
+  {
+   "title": "Pot Roast",
+   "meta": [],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "Chuck roast (any size)"
+    },
+    {
+     "t": "i",
+     "html": "Salt and pepper"
+    },
+    {
+     "t": "i",
+     "html": "Oil, for browning"
+    },
+    {
+     "t": "i",
+     "html": "½ cup beef broth or water"
+    },
+    {
+     "t": "i",
+     "html": "Onions, carrots and potatoes, quartered"
+    },
+    {
+     "t": "i",
+     "html": "2–3 Tbsp “Better Than Bouillon” beef flavoring, plus water to make 1 cup (with pan drippings)"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Pat the roast dry and sprinkle both sides liberally with salt and pepper."
+    },
+    {
+     "t": "s",
+     "html": "Brown all sides in oil (crunchy, no grey meat!)."
+    },
+    {
+     "t": "s",
+     "html": "Remove the roast and deglaze the pan with ½ cup beef broth or water."
+    },
+    {
+     "t": "s",
+     "html": "Put the quartered onions, carrots and potatoes on the bottom of the pan. Place the roast on top."
+    },
+    {
+     "t": "s",
+     "html": "Combine the pan drippings, the Better Than Bouillon, and enough water to make 1 cup. Pour over the roast."
+    },
+    {
+     "t": "s",
+     "html": "Cook according to any roast directions: Instant Pot, crock pot, or baked in the oven."
+    }
+   ],
+   "notes": [
+    "Baking is the favorite method; it tastes better.",
+    "Letting the roast come to room temp for 30 minutes or so before browning makes it taste better.",
+    "The onions are what give it rich flavor. If you skip the veggies, you’ll need a different plan."
+   ],
+   "cat": "Main Dishes",
+   "sort": "pot roast"
+  },
+  {
+   "title": "Thanksgiving Turkey (Allergen-Free)",
+   "meta": [
+    "18 lb turkey · No eggs, dairy, soy or peanuts"
+   ],
+   "desc": [
+    "<i>A simple, dependable roast that keeps the turkey moist without butter.</i>"
+   ],
+   "ing": [
+    {
+     "t": "h",
+     "html": "Turkey"
+    },
+    {
+     "t": "i",
+     "html": "1 turkey, about 18 lb, fully thawed"
+    },
+    {
+     "t": "i",
+     "html": "3 tbsp salt"
+    },
+    {
+     "t": "i",
+     "html": "1 tbsp black pepper"
+    },
+    {
+     "t": "i",
+     "html": "2 tsp paprika (optional)"
+    },
+    {
+     "t": "i",
+     "html": "2 tsp garlic powder"
+    },
+    {
+     "t": "i",
+     "html": "2 tsp onion powder"
+    },
+    {
+     "t": "i",
+     "html": "1 tbsp dried thyme"
+    },
+    {
+     "t": "i",
+     "html": "1 tbsp dried rosemary"
+    },
+    {
+     "t": "i",
+     "html": "1 tbsp olive oil"
+    },
+    {
+     "t": "i",
+     "html": "1 large onion, quartered"
+    },
+    {
+     "t": "i",
+     "html": "1 lemon, halved (optional)"
+    },
+    {
+     "t": "i",
+     "html": "4–6 garlic cloves"
+    },
+    {
+     "t": "i",
+     "html": "3–4 cups chicken broth (allergen-safe)"
+    },
+    {
+     "t": "h",
+     "html": "Gravy"
+    },
+    {
+     "t": "i",
+     "html": "Pan drippings"
+    },
+    {
+     "t": "i",
+     "html": "2–3 cups broth"
+    },
+    {
+     "t": "i",
+     "html": "Cornstarch slurry: ¼ cup cornstarch + ½ cup water"
+    }
+   ],
+   "steps": [
+    {
+     "t": "h",
+     "html": "Roast"
+    },
+    {
+     "t": "s",
+     "html": "Preheat the oven to <b>325°F</b>."
+    },
+    {
+     "t": "s",
+     "html": "Remove giblets and pat the turkey dry."
+    },
+    {
+     "t": "s",
+     "html": "Mix the salt, pepper, paprika, garlic powder, onion powder, thyme, and rosemary."
+    },
+    {
+     "t": "s",
+     "html": "Rub the turkey with olive oil, then coat thoroughly with the seasoning blend."
+    },
+    {
+     "t": "s",
+     "html": "Stuff the cavity with the onion, lemon, and garlic."
+    },
+    {
+     "t": "s",
+     "html": "Place the turkey breast-side up on a rack in a roasting pan. Add 2 cups of broth to the bottom."
+    },
+    {
+     "t": "s",
+     "html": "Roast at 325°F. An 18-lb turkey usually takes about <b>4½–5</b> <b>hours</b>. Add broth as needed so the pan never dries out."
+    },
+    {
+     "t": "s",
+     "html": "<b>Baste every 45 minutes</b> for extra browning."
+    },
+    {
+     "t": "s",
+     "html": "When the <b>breast reaches 165°F and the thigh reaches</b> <b>175°F</b>, remove from the oven."
+    },
+    {
+     "t": "s",
+     "html": "Rest loosely tented with foil for 20–30 minutes before carving."
+    },
+    {
+     "t": "h",
+     "html": "Gravy"
+    },
+    {
+     "t": "s",
+     "html": "Use the pan drippings and add 2–3 cups broth."
+    },
+    {
+     "t": "s",
+     "html": "Whisk in the cornstarch slurry."
+    },
+    {
+     "t": "s",
+     "html": "Simmer until thickened. ‹ PREVMAIN DISHESNEXT ›"
+    }
+   ],
+   "notes": [],
+   "cat": "Main Dishes",
+   "sort": "thanksgiving turkey (allergen-free)"
+  },
+  {
+   "title": "Banana Bread (High Altitude)",
+   "meta": [
+    "from suchasweetheart.com"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1¼ cups flour (high altitude: add 2 Tbsp flour)"
+    },
+    {
+     "t": "i",
+     "html": "1 cup brown sugar (high altitude: decrease by 1 Tbsp)"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp baking soda (high altitude: use ¾ tsp)"
+    },
+    {
+     "t": "i",
+     "html": "½ tsp baking powder (high altitude: use ¼ tsp)"
+    },
+    {
+     "t": "i",
+     "html": "½ Tbsp cinnamon"
+    },
+    {
+     "t": "i",
+     "html": "½ tsp salt"
+    },
+    {
+     "t": "i",
+     "html": "2 mashed bananas"
+    },
+    {
+     "t": "i",
+     "html": "⅓ cup coconut oil (measure solid, then melt; high altitude: decrease by 1 Tbsp)"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp vanilla extract"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp apple cider vinegar"
+    },
+    {
+     "t": "i",
+     "html": "⅜ cup water"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Preheat the oven to 350°F (375°F for high altitude) and grease a loaf pan."
+    },
+    {
+     "t": "s",
+     "html": "In a large bowl, whisk together the flour, brown sugar, baking soda, baking powder, cinnamon, and salt. Set aside."
+    },
+    {
+     "t": "s",
+     "html": "In a separate bowl, mash the bananas. Pour in the melted coconut oil, vanilla, and apple cider vinegar."
+    },
+    {
+     "t": "s",
+     "html": "Pour the wet ingredients into the dry. Add the water and mix until just incorporated. The batter will be lumpy, which is fine. Do not overmix."
+    },
+    {
+     "t": "s",
+     "html": "Transfer to the loaf pan and bake 40–50 minutes (start checking at 40), or until a toothpick inserted into the center comes out clean. Cool at least 15 minutes before slicing."
+    }
+   ],
+   "notes": [
+    "Big batch: recipe ×4 (8 bananas)."
+   ],
+   "cat": "Breads & Breakfast",
+   "sort": "banana bread (high altitude)"
+  },
+  {
+   "title": "Five-Ingredient Vegan Bread",
+   "meta": [
+    "from Vegan in the Freezer"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "3¼ cups flour"
+    },
+    {
+     "t": "i",
+     "html": "2 tsp dry yeast"
+    },
+    {
+     "t": "i",
+     "html": "1½ tsp sea salt"
+    },
+    {
+     "t": "i",
+     "html": "1½ cups warm water"
+    },
+    {
+     "t": "i",
+     "html": "1 tbsp olive oil"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Combine the flour, yeast, and sea salt in a bowl."
+    },
+    {
+     "t": "s",
+     "html": "Add the water and olive oil."
+    },
+    {
+     "t": "s",
+     "html": "Stir with a spoon until the dough comes together."
+    },
+    {
+     "t": "s",
+     "html": "Knead the dough until smooth, cover with a clean cloth, and let rise 2–3 hours."
+    },
+    {
+     "t": "s",
+     "html": "Preheat the oven to 450°F. Grease a baking dish or dust it with flour."
+    },
+    {
+     "t": "s",
+     "html": "Once the dough has doubled, take the edges and fold them toward the center until you shape a ball. Do not knead at this point."
+    },
+    {
+     "t": "s",
+     "html": "Place the dough in the baking dish and let rise 30 minutes. Make a few cuts on the surface with a serrated knife."
+    },
+    {
+     "t": "s",
+     "html": "Bake 30 minutes."
+    },
+    {
+     "t": "s",
+     "html": "Cool completely before slicing and serving. ‹ PREVBREADS &amp; BREAKFASTNEXT ›"
+    }
+   ],
+   "notes": [],
+   "cat": "Breads & Breakfast",
+   "sort": "bread, five-ingredient vegan"
+  },
+  {
+   "title": "Corn Muffins (Vegan)",
+   "meta": [
+    "from lovingitvegan.com"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1¼ cups all-purpose flour (156 g)"
+    },
+    {
+     "t": "i",
+     "html": "1 cup yellow cornmeal (156 g)"
+    },
+    {
+     "t": "i",
+     "html": "½ cup light brown sugar (100 g)"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp baking powder"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp baking soda"
+    },
+    {
+     "t": "i",
+     "html": "½ tsp salt"
+    },
+    {
+     "t": "i",
+     "html": "1 cup soy milk (240 ml) or almond milk"
+    },
+    {
+     "t": "i",
+     "html": "1 Tbsp apple cider vinegar"
+    },
+    {
+     "t": "i",
+     "html": "⅔ cup vegan butter (150 g)"
+    },
+    {
+     "t": "i",
+     "html": "2 Tbsp maple syrup"
+    },
+    {
+     "t": "i",
+     "html": "1½ cups whole sweet corn kernels, canned, drained"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Preheat the oven to 350°F (180°C). Spray a muffin tray with non-stick spray."
+    },
+    {
+     "t": "s",
+     "html": "Sift the flour into a mixing bowl and add the cornmeal, brown sugar, baking powder, baking soda and salt. Mix together."
+    },
+    {
+     "t": "s",
+     "html": "Add the apple cider vinegar to the soy milk and set aside to curdle."
+    },
+    {
+     "t": "s",
+     "html": "Melt the vegan butter in a microwave-safe bowl in 30- second intervals, stirring each time."
+    },
+    {
+     "t": "s",
+     "html": "Add the soy milk mixture and maple syrup to the melted butter and whisk together."
+    },
+    {
+     "t": "s",
+     "html": "Pour the wet ingredients over the dry and mix into a batter. Don’t overmix."
+    },
+    {
+     "t": "s",
+     "html": "Fold in the drained corn kernels."
+    },
+    {
+     "t": "s",
+     "html": "Divide the batter evenly between the muffin cups."
+    },
+    {
+     "t": "s",
+     "html": "Bake 20 minutes, or until a toothpick inserted into the center of a muffin comes out clean."
+    },
+    {
+     "t": "s",
+     "html": "Cool a few minutes in the tray, then move to a wire rack to cool completely."
+    }
+   ],
+   "notes": [
+    "Yellow cornmeal is also called polenta in Australia / South Africa."
+   ],
+   "cat": "Breads & Breakfast",
+   "sort": "corn muffins (vegan)"
+  },
+  {
+   "title": "Judah Pancakes (Vegan)",
+   "meta": [
+    "from noracooks.com"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1½ cups all-purpose flour"
+    },
+    {
+     "t": "i",
+     "html": "1 tablespoon baking powder"
+    },
+    {
+     "t": "i",
+     "html": "½ teaspoon salt"
+    },
+    {
+     "t": "i",
+     "html": "2 tablespoons granulated sugar"
+    },
+    {
+     "t": "i",
+     "html": "1 cup soy milk (or almond, oat or coconut milk)"
+    },
+    {
+     "t": "i",
+     "html": "½ cup water"
+    },
+    {
+     "t": "i",
+     "html": "2 tablespoons canola oil (may omit for oil-free)"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "In a large bowl, whisk together the flour, baking powder, salt and sugar."
+    },
+    {
+     "t": "s",
+     "html": "Pour the milk, water and oil into the dry ingredients and stir with a large spoon until just combined. A few lumps are okay; don’t overmix or the pancakes won’t be fluffy."
+    },
+    {
+     "t": "s",
+     "html": "Heat a large griddle or pan over medium-high heat. Grease with vegan butter or coconut oil and drop about ⅓ cup batter onto it. Cook until bubbles form, then flip and cook until golden brown on the other side, about 1– 2 minutes. Repeat with the remaining batter."
+    },
+    {
+     "t": "s",
+     "html": "Serve with vegan butter, pure maple syrup and perhaps some fresh fruit."
+    }
+   ],
+   "notes": [],
+   "cat": "Breads & Breakfast",
+   "sort": "judah pancakes (vegan)"
+  },
+  {
+   "title": "Pizza Dough",
+   "meta": [
+    "Makes 3 dough balls"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "5 cups bread flour"
+    },
+    {
+     "t": "i",
+     "html": "1½ tsp salt"
+    },
+    {
+     "t": "i",
+     "html": "1¼ tsp dry active yeast (not 1 package)"
+    },
+    {
+     "t": "i",
+     "html": "2 tsp sugar"
+    },
+    {
+     "t": "i",
+     "html": "1 Tbsp oil"
+    },
+    {
+     "t": "i",
+     "html": "2 cups warm water"
+    },
+    {
+     "t": "i",
+     "html": "Garlic / Italian seasoning (handwritten add-in)"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Combine the sugar, yeast and warm water. Let sit until frothy, about 5 minutes."
+    },
+    {
+     "t": "s",
+     "html": "Add the salt, oil, and flour."
+    },
+    {
+     "t": "s",
+     "html": "Knead several minutes and separate into 3 dough balls. (If saving dough for later, wrap in plastic wrap and freeze in a ziploc bag.)"
+    },
+    {
+     "t": "s",
+     "html": "Cover with a greased bowl until doubled."
+    },
+    {
+     "t": "s",
+     "html": "Punch down and transfer onto a greased pizza pan."
+    },
+    {
+     "t": "s",
+     "html": "Roll out as thin as possible (almost see-through)."
+    },
+    {
+     "t": "s",
+     "html": "Poke holes in the dough with a fork and bake at 450° for 10 minutes."
+    },
+    {
+     "t": "s",
+     "html": "Add sauce and toppings, then bake another 10 minutes, straight on the rack."
+    }
+   ],
+   "notes": [
+    "Move the oven rack as high as it will go. Move the pizza off the pan to the rack as soon as it can hold together.",
+    "To freeze: either as a dough ball, or after cooking the crust about 8 minutes, before adding toppings."
+   ],
+   "cat": "Breads & Breakfast",
+   "sort": "pizza dough"
+  },
+  {
+   "title": "Soft Vegan Dinner Rolls",
+   "meta": [
+    "Prep 25 min · Cook 25 min · Rise 2 hrs · Total 2 hrs 50 min · Makes 12 rolls · by Sam Turnbull, It Doesn’t Taste Like Chicken"
+   ],
+   "desc": [
+    "<i>Light, fluffy, buttery, golden with just a hint of sweetness. Made with simple plant-based ingredients, these rolls are a crowd-pleaser for any occasion, from cozy weeknight dinners to festive holiday spreads.</i>"
+   ],
+   "ing": [
+    {
+     "t": "h",
+     "html": "For the rolls"
+    },
+    {
+     "t": "i",
+     "html": "1 cup plant-based milk (such as oat or soy)"
+    },
+    {
+     "t": "i",
+     "html": "2¼ teaspoons (1 packet) instant yeast"
+    },
+    {
+     "t": "i",
+     "html": "3 tablespoons white sugar, divided"
+    },
+    {
+     "t": "i",
+     "html": "¼ cup vegan butter, softened"
+    },
+    {
+     "t": "i",
+     "html": "1 teaspoon salt"
+    },
+    {
+     "t": "i",
+     "html": "3 cups all-purpose flour"
+    },
+    {
+     "t": "h",
+     "html": "Optional topping"
+    },
+    {
+     "t": "i",
+     "html": "1 tablespoon melted vegan butter"
+    },
+    {
+     "t": "i",
+     "html": "1 tablespoon maple syrup or agave"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "<b>Activate the yeast.</b> Warm the plant-based milk in the microwave for about 60 seconds, or until it reaches bath water temperature (110°F / 43°C if using a thermometer). Pour the warmed milk into a large mixing bowl or the bowl of a stand mixer. Add the yeast and 1 tablespoon of sugar, stirring gently. Cover with a clean dish towel and let sit for 5–10 minutes until very foamy.",
+     "img": "images/img_0.jpeg",
+     "imgw": 170.0
+    },
+    {
+     "t": "s",
+     "html": "<b>Make the dough.</b> Add the remaining 2 tablespoons of sugar, softened vegan butter, salt, and flour to the yeast mixture. Stir to form a shaggy dough.<br><i>By hand:</i> Turn the dough onto a lightly floured surface and knead for 5–6 minutes until smooth and elastic. <i>Stand mixer:</i> Use a dough hook and knead on medium speed for about 5 minutes until the dough is smooth and elastic."
+    },
+    {
+     "t": "s",
+     "html": "<b>First rise.</b> Lightly grease a large, clean mixing bowl with a bit of oil or melted vegan butter. Place the dough ball in the bowl, turning it to coat. Cover with a clean dish towel and set in a warm spot to rise for 1–1½ hours, or until doubled in size. The oven with just the light turned on works well."
+    },
+    {
+     "t": "s",
+     "html": "<b>Shape the rolls.</b> Punch down the dough to release air bubbles. Divide it into 12 equal pieces and shape each into a smooth ball. Arrange the balls in a greased 9x13- inch baking pan."
+    },
+    {
+     "t": "s",
+     "html": "<b>Second rise.</b> Cover with a clean dish towel and set in a warm spot to rise for another 1 hour, or until puffy."
+    },
+    {
+     "t": "s",
+     "html": "<b>Bake the rolls.</b> Preheat the oven to 350°F (175°C). Bake for 20–25 minutes, or until golden brown on top. Remove from the oven and immediately brush with the melted butter and maple syrup mixture for a golden, shiny finish. If you prefer less sweetness, brush with melted butter alone."
+    },
+    {
+     "t": "s",
+     "html": "<b>Serving.</b> Allow the rolls to cool in the pan until warm but easy to handle. Serve alongside dinner, spread with vegan butter, or enjoy as they are."
+    },
+    {
+     "t": "s",
+     "html": "<b>Storage tips.</b><br><i>Room temperature:</i> airtight container, up to 3 days. <i>Refrigerator:</i> airtight container, up to 1 week.<br><i>Freezer:</i> baked rolls, up to 3 months. Thaw at room temperature and reheat in a 300°F (150°C) oven for about 10 minutes before serving."
+    }
+   ],
+   "notes": [
+    "<b>Make-ahead and re-warming.</b> After brushing with the butter-maple mixture, let the rolls cool. Store at room temperature up to 3 days, or in the fridge up to a week.",
+    "<b>Oven method (best for freshness).</b> Preheat to 300°F (150°C). Wrap the rolls in aluminum foil and bake 10–15 minutes until warm. For a slightly crispier exterior, remove the foil for the last 2–3 minutes.",
+    "<b>Microwave method (quickest).</b> Place a roll on a microwave-safe plate, cover with a damp paper towel and heat 15–20 seconds per roll, until warm.",
+    "<b>Sweetener swap.</b> Replace the sugar with an equal amount of a liquid sweetener such as maple syrup or agave, or a granulated alternative like coconut sugar. Liquid sweeteners may make the dough stickier, so you might need a touch more flour while kneading.",
+    "<b>Sugar-free option.</b> The rolls work without sugar. The yeast may take longer to activate, the rolls will be less sweet, and the crust might not brown as much, but the texture stays soft.",
+    "<b>Oil-free option.</b> Substitute the softened vegan butter with unsweetened applesauce or plant-based yogurt. The rolls will be slightly less rich but still soft. For brushing, use plant-based milk mixed with a dash of maple syrup or agave.",
+    "<b>Whole wheat rolls.</b> Replace up to half the all-purpose flour with whole wheat flour. The rolls will be slightly denser but still soft. You may need an extra tablespoon or two of plant-based milk.",
+    "Find it online: itdoesnttastelikechicken.com/soft-vegan- dinner-rolls"
+   ],
+   "cat": "Breads & Breakfast",
+   "sort": "soft vegan dinner rolls"
+  },
+  {
+   "title": "White Sandwich Bread",
+   "meta": [
+    "Makes 2 loaves · Time 2½ hours · from @thankfulhomemaking"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1¾ cups warm water"
+    },
+    {
+     "t": "i",
+     "html": "¼ cup honey"
+    },
+    {
+     "t": "i",
+     "html": "1 Tbsp active dry yeast"
+    },
+    {
+     "t": "i",
+     "html": "¼ cup butter, melted"
+    },
+    {
+     "t": "i",
+     "html": "1 egg"
+    },
+    {
+     "t": "i",
+     "html": "2 tsp salt"
+    },
+    {
+     "t": "i",
+     "html": "5 – 5½ cups all-purpose flour"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "<b>Bloom the yeast.</b> In the bowl of a stand mixer, add the warm water, then stir in the honey until dissolved. Sprinkle in the yeast and mix until bubbly. Let sit 10–15 minutes until foamy."
+    },
+    {
+     "t": "s",
+     "html": "<b>Combine wet ingredients.</b> Add the melted butter, egg, and salt. Mix with the dough hook until smooth."
+    },
+    {
+     "t": "s",
+     "html": "<b>Add flour.</b> Add the flour 1 cup at a time while kneading, adding more if necessary. The dough should stick slightly to your finger when touched, but not be overly sticky."
+    },
+    {
+     "t": "s",
+     "html": "<b>Knead</b> for 7 minutes."
+    },
+    {
+     "t": "s",
+     "html": "<b>First rise.</b> Spray a bowl with oil, put the dough in, and turn it over to coat. Cover with a tea towel and let rise in a warm place about an hour, until doubled."
+    },
+    {
+     "t": "s",
+     "html": "<b>Divide.</b> Punch the dough down gently and divide in half."
+    },
+    {
+     "t": "s",
+     "html": "<b>Shape.</b> On a floured counter, shape each piece into a long rectangle and roll it up. Place seam side down in two lightly greased 9×5 bread pans."
+    },
+    {
+     "t": "s",
+     "html": "<b>Second rise.</b> Cover with a tea towel and let rise until doubled, about 30–40 minutes. Preheat the oven to 350°F meanwhile."
+    },
+    {
+     "t": "s",
+     "html": "<b>Bake</b> 25–30 minutes, until golden brown and hollow- sounding when tapped. Move to a cooling rack and spread butter on top."
+    },
+    {
+     "t": "s",
+     "html": "<b>Cool</b> before slicing."
+    }
+   ],
+   "notes": [],
+   "cat": "Breads & Breakfast",
+   "sort": "white sandwich bread"
+  },
+  {
+   "title": "Zucchini Bread (Judah Safe)",
+   "meta": [
+    "Prep 10 min · Cook 50 min · Total 1 hr · 8 slices · from Cozy Peach Kitchen"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1 heaping cup grated zucchini (from one medium zucchini)"
+    },
+    {
+     "t": "i",
+     "html": "1½ cups all-purpose flour"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp baking soda"
+    },
+    {
+     "t": "i",
+     "html": "¼ tsp baking powder"
+    },
+    {
+     "t": "i",
+     "html": "1½ tsp ground cinnamon"
+    },
+    {
+     "t": "i",
+     "html": "½ tsp nutmeg"
+    },
+    {
+     "t": "i",
+     "html": "¼ tsp allspice (optional)"
+    },
+    {
+     "t": "i",
+     "html": "⅛ tsp table salt"
+    },
+    {
+     "t": "i",
+     "html": "½ cup organic light brown sugar"
+    },
+    {
+     "t": "i",
+     "html": "½ cup organic white sugar"
+    },
+    {
+     "t": "i",
+     "html": "½ cup canola or vegetable oil"
+    },
+    {
+     "t": "i",
+     "html": "½ cup non-dairy milk"
+    },
+    {
+     "t": "i",
+     "html": "1 Tbsp apple cider vinegar or white wine vinegar"
+    },
+    {
+     "t": "i",
+     "html": "½ tsp vanilla extract"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Preheat the oven to 350°F."
+    },
+    {
+     "t": "s",
+     "html": "In a small bowl, mix together the dry ingredients: flour, baking powder, baking soda, cinnamon, nutmeg, allspice, salt."
+    },
+    {
+     "t": "s",
+     "html": "In a separate bowl, mix together the wet ingredients: white sugar, brown sugar, oil, non-dairy milk, vinegar, vanilla."
+    },
+    {
+     "t": "s",
+     "html": "Pour the wet ingredients into the dry, mixing until just combined. Fold in the grated zucchini."
+    },
+    {
+     "t": "s",
+     "html": "Lightly grease an 8″ × 4″ loaf pan. Scoop in the batter, smoothing as needed."
+    },
+    {
+     "t": "s",
+     "html": "Bake 50–60 minutes, until a toothpick inserted in the middle comes out clean. The top should be lightly browned and slightly sticky, but not wet."
+    },
+    {
+     "t": "s",
+     "html": "Let rest 10 minutes, then turn out onto a cool rack to cool completely."
+    },
+    {
+     "t": "s",
+     "html": "Slices best when fully cooled. Store covered in the fridge for several days."
+    }
+   ],
+   "notes": [
+    "Grate the zucchini hashbrown- or matchstick-carrot size.",
+    "Milk: soy, almond, oat, hemp, or most non-dairy milks work."
+   ],
+   "cat": "Breads & Breakfast",
+   "sort": "zucchini bread (judah safe)"
+  },
+  {
+   "title": "Air Fried Potatoes",
+   "meta": [],
+   "desc": [
+    "<i>Video recipe: youtu.be/OZQ0mn7zQbI</i>"
+   ],
+   "ing": [],
+   "steps": [],
+   "notes": [
+    "Saved as a video only. Watch it here: youtu.be/ OZQ0mn7zQbI"
+   ],
+   "cat": "Sides & Snacks",
+   "sort": "air fried potatoes"
+  },
+  {
+   "title": "Guacamole",
+   "meta": [],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "Avocados (3 avos ≈ 4 Tbsp diced red onion)"
+    },
+    {
+     "t": "i",
+     "html": "Red onion, diced small"
+    },
+    {
+     "t": "i",
+     "html": "Salt, to taste"
+    },
+    {
+     "t": "i",
+     "html": "Lemon or lime juice, to taste"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Cut the avocados in half and release the pit by slamming the knife into it with a chopping motion and twisting to the right. Scoop the insides into a bowl."
+    },
+    {
+     "t": "s",
+     "html": "Dice some red onion up small for a crunch. Add salt and lemon or lime juice to taste."
+    }
+   ],
+   "notes": [
+    "The onion, salt and citrus are all to taste. With 3 avocados, about 4 Tbsp of diced onion."
+   ],
+   "cat": "Sides & Snacks",
+   "sort": "guacamole"
+  },
+  {
+   "title": "Sausage Salsa Dip",
+   "meta": [],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1 lb sausage"
+    },
+    {
+     "t": "i",
+     "html": "1 block cream cheese"
+    },
+    {
+     "t": "i",
+     "html": "1 jar salsa"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Cook the sausage."
+    },
+    {
+     "t": "s",
+     "html": "Add the cream cheese to melt."
+    },
+    {
+     "t": "s",
+     "html": "Add the salsa and serve warm."
+    }
+   ],
+   "notes": [],
+   "cat": "Sides & Snacks",
+   "sort": "sausage salsa dip"
+  },
+  {
+   "title": "Cinnamon Roll Cake",
+   "meta": [
+    "Prep 10 min · Cook 40 min · Total 50 min · Serves 12 · from thecountrycook.net"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "h",
+     "html": "The cake"
+    },
+    {
+     "t": "i",
+     "html": "3 cups all-purpose flour"
+    },
+    {
+     "t": "i",
+     "html": "1 cup white granulated sugar"
+    },
+    {
+     "t": "i",
+     "html": "4 teaspoons baking powder"
+    },
+    {
+     "t": "i",
+     "html": "2 large eggs"
+    },
+    {
+     "t": "i",
+     "html": "2 teaspoons vanilla extract"
+    },
+    {
+     "t": "i",
+     "html": "1½ cups milk"
+    },
+    {
+     "t": "i",
+     "html": "½ cup (1 stick) salted butter, melted (slightly cooled)"
+    },
+    {
+     "t": "h",
+     "html": "The cinnamon filling"
+    },
+    {
+     "t": "i",
+     "html": "¾ cup salted butter, softened to room temperature (1½ sticks)"
+    },
+    {
+     "t": "i",
+     "html": "1 cup packed light brown sugar"
+    },
+    {
+     "t": "i",
+     "html": "2 Tablespoons all-purpose flour"
+    },
+    {
+     "t": "i",
+     "html": "1 Tablespoon ground cinnamon"
+    },
+    {
+     "t": "h",
+     "html": "The glaze"
+    },
+    {
+     "t": "i",
+     "html": "2 cups powdered sugar"
+    },
+    {
+     "t": "i",
+     "html": "5 Tablespoons milk"
+    },
+    {
+     "t": "i",
+     "html": "1 teaspoon vanilla extract"
+    }
+   ],
+   "steps": [
+    {
+     "t": "h",
+     "html": "The cake"
+    },
+    {
+     "t": "s",
+     "html": "Preheat the oven to 350°F. Spray a 9×13-inch baking dish with nonstick spray (or butter and flour it)."
+    },
+    {
+     "t": "s",
+     "html": "In a large bowl (or stand mixer bowl), combine the flour, sugar, baking powder, eggs, vanilla and milk."
+    },
+    {
+     "t": "s",
+     "html": "While the mixer runs, slowly add the melted butter. Mix just until combined (overmixing makes it tough)."
+    },
+    {
+     "t": "s",
+     "html": "Spread the batter evenly in the prepared dish."
+    },
+    {
+     "t": "h",
+     "html": "The filling"
+    },
+    {
+     "t": "s",
+     "html": "In a small bowl, combine the softened butter, brown sugar, flour and cinnamon. Stir until well combined."
+    },
+    {
+     "t": "s",
+     "html": "Drop the filling by spoonfuls onto the cake batter."
+    },
+    {
+     "t": "s",
+     "html": "Use a butter knife to make swirly, marble-effect patterns all around, dragging the knife through both the filling and the batter."
+    },
+    {
+     "t": "s",
+     "html": "Bake about 35–40 minutes (it took about 40), until a knife inserted in the center comes out clean."
+    },
+    {
+     "t": "h",
+     "html": "The glaze"
+    },
+    {
+     "t": "s",
+     "html": "Whisk together the powdered sugar, milk and vanilla. For thicker glaze add more powdered sugar; for thinner, more milk."
+    },
+    {
+     "t": "s",
+     "html": "Pour the glaze over the warm cake. Serve warm or at room temperature, though it slices easier once cooled."
+    }
+   ],
+   "notes": [],
+   "cat": "Desserts",
+   "sort": "cinnamon roll cake"
+  },
+  {
+   "title": "Eggless Chocolate Chip Cookie Dough",
+   "meta": [
+    "Prep 5 min · Serves 4 · from homanathome.com"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "⅓ cup butter or margarine, softened"
+    },
+    {
+     "t": "i",
+     "html": "2 tbsp granulated sugar"
+    },
+    {
+     "t": "i",
+     "html": "1 tbsp brown sugar"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp vanilla"
+    },
+    {
+     "t": "i",
+     "html": "½ cup baked flour"
+    },
+    {
+     "t": "i",
+     "html": "½ cup chocolate chips"
+    },
+    {
+     "t": "i",
+     "html": "1–3 Tbsp water or milk"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Mix together the butter, sugars, vanilla, flour, and 1 Tbsp water or milk."
+    },
+    {
+     "t": "s",
+     "html": "Add water or milk by the Tbsp until the dough sticks together. Mix in the chocolate chips."
+    },
+    {
+     "t": "s",
+     "html": "Enjoy!"
+    }
+   ],
+   "notes": [
+    "Adapted from Betty Crocker’s Cookbook."
+   ],
+   "cat": "Desserts",
+   "sort": "cookie dough, eggless chocolate chip"
+  },
+  {
+   "title": "Edible Cookie Dough",
+   "meta": [],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1 cup all-purpose flour"
+    },
+    {
+     "t": "i",
+     "html": "¾ cup packed brown sugar"
+    },
+    {
+     "t": "i",
+     "html": "½ cup butter"
+    },
+    {
+     "t": "i",
+     "html": "1 teaspoon vanilla extract"
+    },
+    {
+     "t": "i",
+     "html": "½ teaspoon salt"
+    },
+    {
+     "t": "i",
+     "html": "2 tablespoons milk"
+    },
+    {
+     "t": "i",
+     "html": "½ cup milk chocolate chips"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Heat-treat the flour: microwave 1 minute, or bake at 350°F for 5–7 minutes, to kill any bacteria. Let it cool."
+    },
+    {
+     "t": "s",
+     "html": "In a large bowl, cream together the butter and brown sugar until smooth."
+    },
+    {
+     "t": "s",
+     "html": "Add the vanilla and salt and mix until combined."
+    },
+    {
+     "t": "s",
+     "html": "Gradually add the flour and mix until the dough forms. Add milk as needed for the desired consistency."
+    },
+    {
+     "t": "s",
+     "html": "Fold in the chocolate chips. Enjoy immediately or store in the refrigerator."
+    }
+   ],
+   "notes": [],
+   "cat": "Desserts",
+   "sort": "edible cookie dough"
+  },
+  {
+   "title": "Gingerbread Men Cookies",
+   "cat": "Desserts",
+   "meta": [
+    "Prep 20 min · Cook 10 min · Chill 3 hrs · Total 3 hrs 30 min · Makes 24 cookies · by Sam Merritt, Sugar Spun Run"
+   ],
+   "desc": [
+    "<i>Soft, perfectly spiced, buttery gingerbread cookies that hold their shape for cut-outs, finished with a simple icing that hardens.</i>"
+   ],
+   "ing": [
+    {
+     "t": "h",
+     "html": "For the gingerbread men"
+    },
+    {
+     "t": "i",
+     "html": "½ cup (113 g) unsalted butter, softened"
+    },
+    {
+     "t": "i",
+     "html": "½ cup (100 g) light or dark brown sugar, tightly packed"
+    },
+    {
+     "t": "i",
+     "html": "½ cup (120 ml) unsulphured molasses (Grandma’s or Brer Rabbit; not blackstrap)"
+    },
+    {
+     "t": "i",
+     "html": "1 large egg"
+    },
+    {
+     "t": "i",
+     "html": "2 teaspoons vanilla extract"
+    },
+    {
+     "t": "i",
+     "html": "2¾ cups (345 g) all-purpose flour"
+    },
+    {
+     "t": "i",
+     "html": "¾ teaspoon baking soda"
+    },
+    {
+     "t": "i",
+     "html": "½ teaspoon salt"
+    },
+    {
+     "t": "i",
+     "html": "1½ teaspoons ground ginger"
+    },
+    {
+     "t": "i",
+     "html": "1½ teaspoons ground cinnamon"
+    },
+    {
+     "t": "i",
+     "html": "¼ teaspoon ground cloves"
+    },
+    {
+     "t": "i",
+     "html": "¼ teaspoon ground nutmeg"
+    },
+    {
+     "t": "h",
+     "html": "For the icing"
+    },
+    {
+     "t": "i",
+     "html": "3 cups (375 g) powdered sugar, sifted"
+    },
+    {
+     "t": "i",
+     "html": "2–4 Tablespoons milk"
+    },
+    {
+     "t": "i",
+     "html": "2 Tablespoons light corn syrup"
+    },
+    {
+     "t": "i",
+     "html": "½ teaspoon vanilla extract"
+    },
+    {
+     "t": "i",
+     "html": "Decorative candies and sprinkles, as desired"
+    }
+   ],
+   "steps": [
+    {
+     "t": "h",
+     "html": "The dough"
+    },
+    {
+     "t": "s",
+     "html": "Beat the butter, brown sugar and molasses with a mixer (paddle attachment) until creamy."
+    },
+    {
+     "t": "s",
+     "html": "Mix in the egg and vanilla. It may look curdled; that’s normal."
+    },
+    {
+     "t": "s",
+     "html": "In a separate bowl, whisk the flour, baking soda, salt, ginger, cinnamon, cloves and nutmeg."
+    },
+    {
+     "t": "s",
+     "html": "On low speed, gradually add the dry ingredients until the dough is smooth and cohesive."
+    },
+    {
+     "t": "s",
+     "html": "Divide the dough in two (it’s very sticky, so a spatula helps). Wrap each half tightly in plastic wrap and refrigerate at least 3 hours or overnight."
+    },
+    {
+     "t": "h",
+     "html": "Roll, cut and bake"
+    },
+    {
+     "t": "s",
+     "html": "Preheat the oven to 375°F (190°C) and line a baking sheet with parchment (or bake on an ungreased sheet)."
+    },
+    {
+     "t": "s",
+     "html": "Generously flour a clean surface and lightly flour the dough as well."
+    },
+    {
+     "t": "s",
+     "html": "Roll to about ¼″ (.6 cm) thick and cut out shapes with a cookie cutter (about 3.5″ long)."
+    },
+    {
+     "t": "s",
+     "html": "Use a spatula to move the cookies to the baking sheet, at least 2″ apart. Bake 8–10 minutes."
+    },
+    {
+     "t": "s",
+     "html": "Cool completely on the baking sheet before decorating."
+    },
+    {
+     "t": "h",
+     "html": "The icing"
+    },
+    {
+     "t": "s",
+     "html": "Stir the powdered sugar, 2 Tablespoons of the milk, corn syrup and vanilla together in a medium bowl. Look for icing that drizzles off the spoon and holds its shape for several seconds before dissolving back in. If too thick, add more milk about a teaspoon at a time; if too thin, add more powdered sugar."
+    },
+    {
+     "t": "s",
+     "html": "Transfer to a piping bag with a tip (Wilton #5), or a Ziploc bag with a small piece of the corner snipped off. Pipe onto the cookies and decorate with candies and sprinkles, if desired."
+    },
+    {
+     "t": "s",
+     "html": "Let the icing harden before serving, about 30 minutes (longer if the icing is wetter)."
+    },
+    {
+     "t": "s",
+     "html": "Keep uneaten cookies sealed in an airtight container at room temperature."
+    }
+   ],
+   "notes": [
+    "<b>Brown sugar.</b> Light or dark both work. Dark brown sugar gives darker, slightly sweeter cookies with a stronger molasses taste.",
+    "<b>Rolling.</b> Dust the surface generously with flour. If the dough is still sticky, dust the dough and rolling pin too. If it’s stiff or cracking, rest it at room temperature 10–20 minutes.",
+    "<b>Make ahead.</b> The chilled dough keeps up to 5 days before rolling and baking. The icing can be made 2–3 days ahead; store it airtight with plastic wrap pressed on the surface and stir before using.",
+    "<b>Storage.</b> Cookies keep in an airtight container at room temperature up to two weeks (freshest within one week)."
+   ],
+   "sort": "gingerbread men cookies"
+  },
+  {
+   "title": "Homemade Fudge",
+   "meta": [],
+   "desc": [],
+   "ing": [
+    {
+     "t": "h",
+     "html": "Melt together"
+    },
+    {
+     "t": "i",
+     "html": "12 oz Velveeta"
+    },
+    {
+     "t": "i",
+     "html": "2 sticks butter"
+    },
+    {
+     "t": "h",
+     "html": "Dry mix"
+    },
+    {
+     "t": "i",
+     "html": "2 lb powdered sugar (roughly eight cups)"
+    },
+    {
+     "t": "i",
+     "html": "½ cup cocoa powder"
+    },
+    {
+     "t": "h",
+     "html": "Optional"
+    },
+    {
+     "t": "i",
+     "html": "Nuts"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Cube the Velveeta and butter and melt together in 30- second increments, stirring."
+    },
+    {
+     "t": "s",
+     "html": "Mix the powdered sugar and cocoa together."
+    },
+    {
+     "t": "s",
+     "html": "Add the melted mixture and combine. Add nuts if desired."
+    },
+    {
+     "t": "s",
+     "html": "Put in a flat dish and let set in the fridge until hardened."
+    }
+   ],
+   "notes": [],
+   "cat": "Desserts",
+   "sort": "homemade fudge"
+  },
+  {
+   "title": "Oreo Cheesecake Cupcakes",
+   "meta": [
+    "12 muffin cups + 4 ramekins"
+   ],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "22 Oreos: 16 left whole, 6 coarsely chopped"
+    },
+    {
+     "t": "i",
+     "html": "2 8-oz packages cream cheese, at room temperature (Neufchâtel is fine)"
+    },
+    {
+     "t": "i",
+     "html": "½ cup sugar"
+    },
+    {
+     "t": "i",
+     "html": "½ tsp vanilla extract"
+    },
+    {
+     "t": "i",
+     "html": "2 large eggs, room temperature, lightly beaten"
+    },
+    {
+     "t": "i",
+     "html": "½ cup sour cream"
+    },
+    {
+     "t": "i",
+     "html": "Pinch of salt"
+    }
+   ],
+   "steps": [
+    {
+     "t": "s",
+     "html": "Preheat the oven to 275°F."
+    },
+    {
+     "t": "s",
+     "html": "Line 12 standard muffin tins and 4 ramekins (or 16 muffin tins, if you have them) with paper liners."
+    },
+    {
+     "t": "s",
+     "html": "Place 1 whole Oreo in the bottom of each lined cup."
+    },
+    {
+     "t": "s",
+     "html": "Beat the cream cheese in a stand mixer on medium. Gradually beat in the sugar and vanilla."
+    },
+    {
+     "t": "s",
+     "html": "Pour in the beaten eggs a little at a time, scraping down the sides after each addition."
+    },
+    {
+     "t": "s",
+     "html": "Beat in the sour cream and salt."
+    },
+    {
+     "t": "s",
+     "html": "Stir in the chopped cookies by hand."
+    },
+    {
+     "t": "s",
+     "html": "Pour the batter into the prepared tins, filling each almost to the top."
+    },
+    {
+     "t": "s",
+     "html": "Bake, rotating the pan halfway through, until the filling is set, 22–25 minutes."
+    },
+    {
+     "t": "s",
+     "html": "Cool in the pans about 15 minutes on a wire rack, then move to a plate in the refrigerator for at least 4 hours."
+    }
+   ],
+   "notes": [],
+   "cat": "Desserts",
+   "sort": "oreo cheesecake cupcakes"
+  },
+  {
+   "title": "Tiramisu",
+   "meta": [],
+   "desc": [],
+   "ing": [
+    {
+     "t": "i",
+     "html": "24 Savoiardi biscuits"
+    },
+    {
+     "t": "i",
+     "html": "108 g ground coffee"
+    },
+    {
+     "t": "i",
+     "html": "480 g mascarpone cheese"
+    },
+    {
+     "t": "i",
+     "html": "6 egg yolks"
+    },
+    {
+     "t": "i",
+     "html": "96 g sugar"
+    },
+    {
+     "t": "i",
+     "html": "6 drops saline solution (dissolve 5 g salt in 20 g boiling water; store in a dropper bottle)"
+    },
+    {
+     "t": "i",
+     "html": "Cocoa powder, to finish"
+    }
+   ],
+   "steps": [
+    {
+     "t": "h",
+     "html": "Make the coffee (Aeropress)"
+    },
+    {
+     "t": "s",
+     "html": "Use a fine grind setting: finer than typical pourover but coarser than espresso."
+    },
+    {
+     "t": "s",
+     "html": "For each batch: add coffee and water, gently stir at 2 minutes, stir again at 4 minutes, and press at 6 minutes total."
+    },
+    {
+     "t": "s",
+     "html": "For the 108 g of coffee needed, brew 2 batches of 40 g coffee to 200 g water, plus 1 final batch of 28 g coffee to 140 g water."
+    },
+    {
+     "t": "s",
+     "html": "Weigh the combined liquid. You need exactly 360 g: add cold water if too little, remove some if too much."
+    },
+    {
+     "t": "s",
+     "html": "Split into two equal 180 g portions, one for each layer. Allow to cool completely."
+    },
+    {
+     "t": "s",
+     "html": "Add 6 drops of saline solution to the cooled coffee."
+    },
+    {
+     "t": "h",
+     "html": "Make the rest"
+    },
+    {
+     "t": "s",
+     "html": "Put the egg yolks in a ziplock bag and cook with a sous vide circulator at 60°C for 30 minutes, then cool completely. (Without a sous vide, use them raw, or mix with the sugar and heat in a bain-marie to 70°C, then cool quickly.)"
+    },
+    {
+     "t": "s",
+     "html": "Mix the sugar and egg yolk with a hand or stand mixer at a relatively low speed for 4–5 minutes, until increased in volume and notably thicker."
+    },
+    {
+     "t": "s",
+     "html": "Add the mascarpone in thirds, each time incorporating on low speed for 30–60 seconds. It doesn’t need to be flawlessly mixed."
+    },
+    {
+     "t": "s",
+     "html": "Assemble: prepare your tray. Pour 180 g of the coffee into a bowl. Take half the Savoiardi, dunk only the non- sugared side, turn upside down and place in the tray. Repeat with half the biscuits. Starting with the last biscuits dunked, brush any remaining coffee onto the layer."
+    },
+    {
+     "t": "s",
+     "html": "Carefully spread half of the mascarpone mixture over the biscuits."
+    },
+    {
+     "t": "s",
+     "html": "Add the remaining 180 g of coffee to the bowl and repeat the dunking with the remaining biscuits."
+    },
+    {
+     "t": "s",
+     "html": "Add the remaining mascarpone cream."
+    },
+    {
+     "t": "s",
+     "html": "Refrigerate at least 8 hours, ideally 24."
+    },
+    {
+     "t": "s",
+     "html": "Before serving, dust with cocoa powder. ‹ PREVDESSERTSNEXT ›"
+    }
+   ],
+   "notes": [],
+   "cat": "Desserts",
+   "sort": "tiramisu"
+  },
+  {
+   "title": "Wacky Cake",
+   "meta": [],
+   "desc": [
+    "<i>A small chocolate cake, from a handwritten card.</i>"
+   ],
+   "ing": [
+    {
+     "t": "i",
+     "html": "1½ cups plain flour"
+    },
+    {
+     "t": "i",
+     "html": "1 cup sugar"
+    },
+    {
+     "t": "i",
+     "html": "½ tsp salt"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp baking soda (card says “B.S.”)"
+    },
+    {
+     "t": "i",
+     "html": "¼ cup cocoa"
+    },
+    {
+     "t": "i",
+     "html": "1 tsp vanilla"
+    },
+    {
+     "t": "i",
+     "html": "⅓ cup oil"
+    },
+    {
+     "t": "i",
+     "html": "1 Tbsp white vinegar"
+    },
+    {
+     "t": "i",
+     "html": "1 cup coffee (or water)"
+    }
+   ],
+   "steps": [],
+   "notes": [
+    "Double this recipe for a regular-size cake.",
+    "Bake at 350°. Depending on the pan, check at 30 minutes to see if it needs longer.",
+    "The card lists ingredients only; no mixing method was written down."
+   ],
+   "cat": "Desserts",
+   "sort": "wacky cake"
+  }
+ ]
+}
