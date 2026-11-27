@@ -1,6 +1,6 @@
 @page { size: 440.64pt 587.52pt; margin: 51pt 57.6pt 60.5pt 57.6pt;
   @top-center { content: element(nav); vertical-align: top; padding-top: 18.7pt; }
-  @bottom-center { content: counter(page); font: 9.5pt/13.5pt 'Source Sans 3'; color:#666; vertical-align: top; padding-top: 8pt; } }
+  @bottom-center { content: counter(page); font: 9.5pt/13.5pt 'Source Sans 3'; color:#666; vertical-align: bottom; padding-bottom: 14.5pt; } }
 @page :first { margin:0; @top-center{content:none} @bottom-center{content:none} }
 html { font-family: 'Lora','Inter','DejaVu Sans',serif; color:#111; font-size:11.5pt; }
 body { margin:0 }
@@ -9,7 +9,7 @@ body { margin:0 }
 a { color:inherit; text-decoration:none }
 .page { break-before: page; }
 .lab { font:9.5pt/13.5pt 'Source Sans 3'; letter-spacing:1.7pt; text-transform:uppercase; color:#555; margin:0 0 1.2pt; }
-h1 { font:600 22pt/28.1pt 'Lora'; margin:0; padding-bottom:5pt; border-bottom:1.5pt solid #111; bookmark-level:1; bookmark-label: content(); }
+h1 { font:600 22pt/27pt 'Lora'; margin:0; padding-bottom:5pt; border-bottom:1.5pt solid #111; bookmark-level:1; bookmark-label: content(); }
 h1.rt { border:0; padding:0; bookmark-level:2 }
 .thead { border-bottom:1.5pt solid #111; padding-bottom:9pt; }
 .meta { font:10.5pt/13pt 'Source Sans 3'; color:#444; margin-top:4pt; }
@@ -53,3 +53,5 @@ b { font-weight:700 }
 .cnt { position:absolute; top:364pt; left:0; right:0; font:10pt/16pt 'Source Sans 3'; letter-spacing:2.5pt; color:#555 }
 .open { position:absolute; top:430.8pt; left:142.8pt; width:152.4pt; height:37.4pt; border:1.5pt solid #111; font:11pt/15.6pt 'Source Sans 3'; letter-spacing:1.5pt; color:#111 }
 .foot { position:absolute; top:539pt; left:0; right:0; font:9pt/13pt 'Source Sans 3'; color:#666 }
+
+li.keep { break-after:avoid; break-inside:avoid }

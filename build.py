@@ -68,6 +68,9 @@ for c,sl in CATS:
             A('<div class="sec">Notes</div><ul class="notes">')
             for nt in r['notes']: A(f'<li>{nt}</li>')
             A('</ul>')
+        for j in range(len(out)-1,-1,-1):
+            if out[j].startswith('<li'):
+                out[j]=out[j].replace('<li','<li class="keep"',1); break
         prev=f'<a class="pn" href="#{lst[i-1]["id"]}">‹ PREV</a>' if i>0 else '<span class="pn off">‹ PREV</span>'
         nxt=f'<a class="pn" href="#{lst[i+1]["id"]}">NEXT ›</a>' if i<len(lst)-1 else '<span class="pn off">NEXT ›</span>'
         A(f'<div class="pnrow">{prev}<a class="mid" href="#cat-{sl}">{e(c.upper())}</a>{nxt}</div></section>')
