@@ -20,4 +20,6 @@ Builds the **Family Recipes** Kindle Scribe PDF (tappable contents, A–Z index,
 - v3 – 2026-11-27 – 36 recipes, 80 pages (added Gingerbread Men Cookies). Superseded before upload.
 - v4 – 2026-11-27 – same content; bottom PREV / category / NEXT buttons are now tappable links, cover button text centered.
 
+- v5 – 2026-11-27 – Gingerbread Men Cookies: added egg-free option (ingredient line, step 2, first note). Not yet tested in the recipe.
+
 Note: build the bottom buttons as table cells, not flex items; WeasyPrint drops link annotations on flex items.
