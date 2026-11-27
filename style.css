@@ -40,9 +40,9 @@ ul.notes { margin-top:5pt }
 ul.notes li { position:relative; padding-left:15.9pt; line-height:15.7pt; margin-bottom:0.5pt; orphans:2; widows:2 }
 ul.notes li:before { content:'•'; position:absolute; left:7pt; }
 b { font-weight:700 }
-.pnrow { display:flex; margin:20pt 15.3pt 0; break-inside:avoid; gap:7.2pt }
-.pn, .mid { border:1pt solid #777; border-radius:3pt; font:10pt/14.3pt 'Source Sans 3'; letter-spacing:1pt; padding:5.7pt 12.4pt; text-align:center; color:#111; white-space:nowrap }
-.mid { flex:1 }
+.pnrow { display:table; width:309.3pt; margin:20pt auto 0; border-spacing:7.2pt 0; break-inside:avoid }
+.pn, .mid { display:table-cell; border:1pt solid #777; border-radius:3pt; font:10pt/14.3pt 'Source Sans 3'; letter-spacing:1pt; padding:5.7pt 12.4pt; text-align:center; color:#111; white-space:nowrap }
+.mid { width:100% }
 .pn.off { border-color:#ddd; color:#bbb }
 /* cover */
 .cover { height:587.52pt; position:relative; text-align:center; page-break-after:always }
@@ -51,7 +51,7 @@ b { font-weight:700 }
 .crule { position:absolute; top:319.2pt; left:171.6pt; width:97.4pt; height:1.1pt; background:#111 }
 .sub { position:absolute; top:331pt; left:0; right:0; font:italic 14pt/20pt 'Lora'; color:#333 }
 .cnt { position:absolute; top:364pt; left:0; right:0; font:10pt/16pt 'Source Sans 3'; letter-spacing:2.5pt; color:#555 }
-.open { position:absolute; top:430.8pt; left:142.8pt; width:152.4pt; height:37.4pt; border:1.5pt solid #111; font:11pt/15.6pt 'Source Sans 3'; letter-spacing:1.5pt; color:#111 }
+.open { position:absolute; top:430.8pt; left:142.8pt; width:152.4pt; height:37.4pt; border:1.5pt solid #111; font:11pt/37.4pt 'Source Sans 3'; letter-spacing:1.5pt; text-indent:1.5pt; text-align:center; color:#111 }
 .foot { position:absolute; top:539pt; left:0; right:0; font:9pt/13pt 'Source Sans 3'; color:#666 }
 
 li.keep { break-after:avoid; break-inside:avoid }
